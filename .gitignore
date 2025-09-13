@@ -1,0 +1,5 @@
+.env
+
+venv/
+__pycache__/
+voice_input.wav

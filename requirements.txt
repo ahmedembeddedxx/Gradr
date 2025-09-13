@@ -1,0 +1,8 @@
+streamlit 
+openai 
+pandas 
+openpyxl 
+SpeechRecognition 
+sounddevice 
+scipy
+python-dotenv
